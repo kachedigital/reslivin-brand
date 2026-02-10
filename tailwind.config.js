@@ -56,9 +56,11 @@ module.exports = {
           foreground: "hsl(var(--card-foreground))",
         },
         // New theme colors
-        charcoal: "#535353", // neutral-dark
-        teal: "#0096b1", // primary-accent
-        coral: "#8b07e7", // secondary-accent
+        charcoal: "#1a1f24", // neutral-dark (reslivin slate)
+        teal: "#1D90A5", // primary-accent (reslivin teal)
+        "reslivin-teal": "#1D90A5",
+        "reslivin-slate": "#1a1f24",
+        "reslivin-slate-light": "#2d343a",
         lemon: "#f0eadb", // highlight-warm
         lightGray: "#B7B7B7", // neutral-mid
       },
@@ -103,7 +105,7 @@ module.exports = {
         "draw-line": "draw-line 2s ease-in-out forwards",
       },
       backgroundImage: {
-        "gradient-tech": "linear-gradient(90deg, #0096b1, #8b07e7)",
+        "gradient-tech": "linear-gradient(90deg, #1D90A5, #2d343a)",
         "gradient-conic": "conic-gradient(var(--conic-position), var(--tw-gradient-stops))",
       },
     },

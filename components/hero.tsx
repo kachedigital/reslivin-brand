@@ -3,13 +3,13 @@
 import { motion } from "framer-motion"
 import { FlipWords } from "@/components/ui/flip-words"
 import { Button } from "@/components/ui/button"
-import { useEffect, useState } from "react"
+import React, { useEffect, useState } from "react"
 
 export default function Hero() {
   const [isClient, setIsClient] = useState(false)
 
   // Words to cycle through in the FlipWords component
-  const words = ["AI Automation", "Public Label Rights", "Digital Products", "Content Systems"]
+  const words = ["Intelligence", "Destiny", "Assets", "Future"]
 
   useEffect(() => {
     setIsClient(true)
@@ -18,59 +18,61 @@ export default function Hero() {
   if (!isClient) {
     return (
       <div className="relative pt-32 pb-20 sm:pt-40 sm:pb-24 overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-black"></div>
+        <div className="absolute inset-0 z-0 bg-[#0f1115]"></div>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
-          <p className="max-w-2xl mx-auto text-lg sm:text-xl text-white/90 mb-10 font-body">Loading...</p>
+          <p className="max-w-2xl mx-auto text-lg sm:text-xl text-white/90 mb-10 font-body">Initializing...</p>
         </div>
       </div>
     )
   }
 
   return (
-    <div className="relative min-h-screen overflow-hidden flex items-end">
-      {/* Video Background */}
-      <div className="absolute inset-0 z-0 overflow-hidden">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute w-full h-full object-cover"
-          style={{ filter: "brightness(1)" }}
-          onError={(e) => {
-            console.warn("Video failed to load:", e)
-          }}
-        >
-          <source
-            src="https://synaz3xz7xc7xzre.public.blob.vercel-storage.com/NextGen%20PLR/pink_wave.mp4"
-            type="video/mp4"
-          />
-          Your browser does not support the video tag.
-        </video>
-        <div className="absolute inset-0 bg-black/20"></div>
-      </div>
+    <div className="relative min-h-[90vh] overflow-hidden flex items-center justify-center">
+      {/* Background Overlay */}
+      <div className="absolute inset-0 z-0 bg-[#0f1115]/50"></div>
 
       {/* Content */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 pb-20 w-full">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 w-full py-20">
+        <motion.h1
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5 }}
+          className="text-5xl md:text-7xl font-display font-bold text-white mb-6"
+        >
+          Own Your <FlipWords words={words} duration={3000} className="text-[#1D90A5]" />
+        </motion.h1>
+
         <motion.p
           initial={{ opacity: 0 }}
-          animate={{ opacity: 3 }}
-          transition={{ duration: 0.3, delay: 0.8 }}
-          className="max-w-2xl mx-auto text-lg sm:text-xl text-white/90 mb-10 font-body"
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.5, delay: 0.3 }}
+          className="max-w-3xl mx-auto text-lg sm:text-xl text-[#B7B7B7] mb-12 font-body leading-relaxed"
         >
-          Discover how <FlipWords words={words} duration={5000} className="inline-block mx-1" /> can unlock your earning
-          potential.
+          Stop being a passenger in the AI revolution. <span className="text-white font-semibold">Reslivin</span> is your
+          Home Base—the chassis for your professional memory, the vault for your assets, and the partner for your
+          growth.
         </motion.p>
 
         <motion.div
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 3 }}
-          transition={{ duration: 0.3, delay: 1 }}
-          className="flex flex-wrap justify-center gap-4 z-10"
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.5, delay: 0.6 }}
+          className="flex flex-wrap justify-center gap-6"
         >
-          <Button className="relative group px-8 py-6 text-lg bg-gradient-to-r from-[#0096b1] to-[#8b07e7] hover:opacity-90 text-white transition-all duration-300 btn-hover-lift font-display">
-            <span className="relative z-10">Get Your Free Guide</span>
-            <div className="absolute inset-0 bg-white/20 blur-lg group-hover:blur-xl transition-all duration-300 opacity-0 group-hover:opacity-100" />
+          <Button
+            asChild
+            className="px-8 py-7 text-lg bg-[#1D90A5] hover:bg-[#157a8c] text-white transition-all duration-300 rounded-lg font-display font-bold shadow-[0_0_20px_rgba(29,144,165,0.3)] cursor-pointer"
+          >
+            <a href="#guide">Establish Your Home Base</a>
+          </Button>
+          <Button
+            variant="outline"
+            asChild
+            className="px-8 py-7 text-lg border-2 border-[#2d343a] text-white hover:bg-white/5 transition-all duration-300 rounded-lg font-display cursor-pointer"
+          >
+            <a href="https://reslivin.com/ecosystem" target="_blank" rel="noopener noreferrer">
+              View the Ecosystem
+            </a>
           </Button>
         </motion.div>
       </div>

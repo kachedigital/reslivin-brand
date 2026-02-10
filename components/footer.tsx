@@ -11,8 +11,8 @@ export default function Footer() {
           <div className="space-y-4">
             <Link href="/" className="inline-block">
               <Image
-                src="https://synaz3xz7xc7xzre.public.blob.vercel-storage.com/NextGen%20PLR/3.png"
-                alt="NextGen PLR"
+                src="/logo.png"
+                alt="Reslivin"
                 width={280}
                 height={60}
                 className="h-16 w-auto"
@@ -70,7 +70,7 @@ export default function Footer() {
             <ul className="space-y-2 text-sm text-[#B7B7B7]">
               <li className="flex items-center gap-2">
                 <Mail className="h-4 w-4" />
-                <span>info@nextgenplr.co</span>
+                <span>info@reslivin.com</span>
               </li>
             </ul>
           </div>
@@ -78,7 +78,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="border-t border-[#2e2e2e] mt-12 pt-6 text-sm text-[#B7B7B7] text-center">
-          © {new Date().getFullYear()} NextGenPLR. All rights reserved.
+          © {new Date().getFullYear()} Reslivin. All rights reserved.
         </div>
       </div>
     </footer>

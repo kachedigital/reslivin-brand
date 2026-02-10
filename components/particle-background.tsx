@@ -28,7 +28,7 @@ export default function ParticleBackground() {
     window.addEventListener("resize", setCanvasDimensions)
 
     // Particle properties
-    const particleCount = 50
+    const particleCount = 25
     const particles: Particle[] = []
 
     interface Particle {
@@ -44,15 +44,15 @@ export default function ParticleBackground() {
     // Create particles
     try {
       for (let i = 0; i < particleCount; i++) {
-        const colors = ["#0096b1", "#8b07e7", "#f0eadb"]
+        const colors = ["#1D90A5", "#2d343a"]
         particles.push({
           x: Math.random() * canvas.width,
           y: Math.random() * canvas.height,
-          radius: Math.random() * 2 + 1,
+          radius: Math.random() * 1.5 + 0.5,
           color: colors[Math.floor(Math.random() * colors.length)],
-          speedX: (Math.random() - 0.5) * 0.3,
-          speedY: (Math.random() - 0.5) * 0.3,
-          alpha: Math.random() * 0.5 + 0.1,
+          speedX: (Math.random() - 0.5) * 0.2,
+          speedY: (Math.random() - 0.5) * 0.2,
+          alpha: Math.random() * 0.3 + 0.1,
         })
       }
     } catch (error) {

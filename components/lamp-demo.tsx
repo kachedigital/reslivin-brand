@@ -15,7 +15,7 @@ export default function LampDemo() {
         }}
         className="mt-12 text-4xl md:text-6xl font-display font-bold text-center text-white"
       >
-        {"Plug-and-Profit"} <br /> {"PLR That Actually Sells"}
+        {"Own Your Future"} <br /> {"The Sovereign Home Base"}
       </motion.h1>
 
       <motion.p
@@ -26,10 +26,10 @@ export default function LampDemo() {
           duration: 0.8,
           ease: "easeInOut",
         }}
-        className="text-xl font-display font-semibold text-left text-white max-w-2xl mt-4"
+        className="text-xl font-display font-semibold text-center text-[#B7B7B7] max-w-2xl mt-4"
       >
-        Launch your online business fast with premium PLR products, done-for-you systems, and AI-powered tools designed
-        to help you earn — even if you're just starting out.
+        Centralize your scattered intelligence into a fortified vault. Reslivin provides the chassis for your
+        professional memory and the partner for your growth.
       </motion.p>
     </LampContainer>
   )
